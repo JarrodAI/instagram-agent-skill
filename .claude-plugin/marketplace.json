@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "instagram-agent",
-      "description": "Thirteen Claude skills that run an Instagram account, including a scored hook panel, a viral research skill, a caption linter and a humanizer.",
+      "description": "Fourteen Claude skills for Instagram, including one category-driven card-app growth skill, a scored hook panel, research tools, a caption linter and a humanizer.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill"

@@ -1,6 +1,6 @@
 # The Instagram agent skill
 
-Thirteen Claude skills that run an Instagram account. Free, MIT, no signup, no
+Fourteen Claude skills that run an Instagram account. Free, MIT, no signup, no
 API key, nothing to connect.
 
 One of them writes your Reels off 26 hook formulas and scores the hook before
@@ -16,6 +16,28 @@ of a draft, then scores what is left against a five-check panel before you ever
 see it.
 
 **Nothing gets posted until you say yes.** These skills write. You post.
+
+## One skill for a collectible-card app
+
+Use `/ig-card-growth` as a single entry point for Instagram content and growth
+work. Give it a card category such as Pokémon, sports cards, or MTG; with only
+the category, it starts a tailored weekly growth sprint. It also handles the
+other workflows below when requested, including Reels, captions, carousels,
+Stories, profile review, research, community drafts, repurposing, and audits.
+It prepares material for your review and does not publish or promise views.
+
+To install just this standalone skill in Claude Code:
+
+```bash
+git clone https://github.com/JarrodAI/instagram-agent-skill.git
+cp -r instagram-agent-skill/skills/ig-card-growth ~/.claude/skills/
+```
+
+Then start with `/ig-card-growth Pokémon TCG` (or your category). The helper
+scripts and reference files are bundled inside the skill directory. For
+reusable app facts and voice, optionally copy
+`skills/ig-card-growth/templates/card-app.md` to
+`~/.claude/instagram/card-app.md` and fill it in.
 
 ## Install
 
@@ -52,7 +74,7 @@ reels and say "write my voice.md from these". Every skill reads that file. It
 matters more here than on other platforms, because you have to say the words
 out loud.
 
-## The thirteen
+## The skills
 
 | command | what it does |
 | --- | --- |
@@ -69,6 +91,7 @@ out loud.
 | `/ig-dm` | The keyword delivery, the first message, the collab pitch, and the two follow-ups. Two. |
 | `/ig-repurpose` | One video, podcast or newsletter into a week of reels and carousels that each stand alone. |
 | `/ig-audit` | Post-mortem on what you already posted. Ranks by outlier multiple and sends per reach, not views. |
+| `/ig-card-growth` | One category-driven entry point for card-app content planning, Reels, captions, carousels, Stories, profile, research, community drafts, repurposing, and audits. |
 
 ## The five tools that actually run
 

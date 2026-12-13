@@ -1,6 +1,6 @@
 {
   "name": "instagram-agent",
-  "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 hook formulas with a scored hook and a timed beat sheet, a research skill that finds what is working in your niche and ranks it by outlier multiple, captions linted against the feed truncation, carousels, stories, profile score, weekly plan, comments, replies, DMs, repurposing, audits, and a humanizer that strips the AI fingerprint before anything ships.",
+  "description": "Fourteen Claude skills for Instagram, including ig-card-growth: one category-driven entry point for collectible-card app growth, plus focused tools for Reels, research, captions, carousels, Stories, profiles, comments, replies, DMs, repurposing, audits, and humanizing.",
   "version": "1.0.0",
   "author": {
     "name": "Jake Schincariol",
